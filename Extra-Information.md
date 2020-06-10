@@ -2,7 +2,7 @@
 
 Just extra information that is not important.
 
-## On join of a world
+## Join message
 
 In version 1.15.2-1.0.1 there will be a join message in the chat. It will display if the version of this mod you are using has an update.
 
