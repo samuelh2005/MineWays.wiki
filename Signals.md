@@ -13,6 +13,6 @@ Semaphore Signal Image,
 Signal Blocks are the space of track in between Signals
 
 Example Image Of A **Signal Block**,
-![](https://github.com/ajh123/Transportation-Craft/blob/master/wiki%20images/Semaphor%20Signal.png?raw=true)
+https://github.com/ajh123/Transportation-Craft/blob/master/wiki%20images/A%20Signal%20Block.png?raw=true
 
 If there is or not a train in the **Signal Block** the signal's **Aspect** will change
