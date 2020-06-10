@@ -4,14 +4,15 @@
 There are currently 2 types of Signals : LED and Semaphore, these both do the same job, stop / start trains based on the **Signal Block** ahead
 
 Led Signal Image,
-
+![](https://github.com/ajh123/Transportation-Craft/blob/master/wiki%20images/Led%20Signal.png?raw=true)
 
 Semaphore Signal Image,
-
+![](https://github.com/ajh123/Transportation-Craft/blob/master/wiki%20images/Semaphor%20Signal.png?raw=true)
 
 ## Signal Blocks
 Signal Blocks are the space of track in between Signals
 
 Example Image Of A **Signal Block**,
+![](https://github.com/ajh123/Transportation-Craft/blob/master/wiki%20images/Semaphor%20Signal.png?raw=true)
 
 If there is or not a train in the **Signal Block** the signal's **Aspect** will change
