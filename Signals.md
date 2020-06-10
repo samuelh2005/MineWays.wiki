@@ -9,6 +9,10 @@ Led Signal Image,
 Semaphore Signal Image,
 ![](https://github.com/ajh123/Transportation-Craft/blob/master/wiki%20images/Semaphor%20Signal.png?raw=true)
 
+## Extra information for Signals
+* They need a Pickaxe stronger than Stone to mine.
+* They produce a light level of 7
+
 ## Signal Blocks
 Signal Blocks are the space of track in between Signals
 
