@@ -1,3 +1,5 @@
+# THIS WIKI IS OUTDATED. SEE [HERE](https://minersonline.tk/docs/docs/en/mineways) INSTEAD!
+
 # Extra Information
 
 Just extra information that is not important.
