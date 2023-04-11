@@ -1,3 +1,5 @@
+# THIS WIKI IS OUTDATED. SEE [HERE](https://minersonline.tk/docs/docs/en/mineways) INSTEAD!
+
 # **NOT IMPLEMENTED YET**
 
 # Signals intro
